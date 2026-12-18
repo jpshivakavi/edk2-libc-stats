@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/tianocore/edk2-libc,88,50
+/tianocore/edk2-libc/pulls,56,14
+/tianocore/edk2-libc/pull/129,22,5
+/tianocore/edk2-libc/issues,16,5
+/tianocore/edk2-libc/tree/master/AppPkg/Applications,15,8
+/tianocore/edk2-libc/pull/130,15,4
+/tianocore/edk2-libc/tree/master/AppPkg/Applications/Python,14,11
+/tianocore/edk2-libc/tree/master/AppPkg,13,11
+/tianocore/edk2-libc/blob/master/AppPkg/Applications/Python/Python-3.6.8/Py368ReadMe.txt,10,10
+/tianocore/edk2-libc/tree/master/StdLib,10,4
