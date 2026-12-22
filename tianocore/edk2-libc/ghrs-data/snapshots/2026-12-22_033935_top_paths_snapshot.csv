@@ -1,0 +1,11 @@
+url_path,views_total,views_unique
+/tianocore/edk2-libc,94,51
+/tianocore/edk2-libc/pulls,45,13
+/tianocore/edk2-libc/tree/master/AppPkg/Applications,20,10
+/tianocore/edk2-libc/tree/master/AppPkg/Applications/Python,17,14
+/tianocore/edk2-libc/issues,17,6
+/tianocore/edk2-libc/pull/129,17,4
+/tianocore/edk2-libc/pull/130,15,4
+/tianocore/edk2-libc/tree/master/AppPkg,14,12
+/tianocore/edk2-libc/tree/master/StdLib,12,5
+/tianocore/edk2-libc/tree/master/AppPkg/Applications/Python/Python-3.12.13,11,6
